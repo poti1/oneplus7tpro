@@ -16,3 +16,6 @@ LineageOS/lineage-*.zip
 LineageOS/MindTheGapps*.zip
 LineageOS/LineageImages/*.img
 !LineageOS/LineageImages/super_empty.img
+
+Simple/*images
+Root
